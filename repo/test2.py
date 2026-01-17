@@ -1,0 +1,5 @@
+print("to jest test dopisuję tekst")
+print("zmiana środek też  pliku a teraz usunąłem")
+print("3 linijka")
+print("4 linijka")
+print("5 linijka")

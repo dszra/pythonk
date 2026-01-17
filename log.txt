@@ -1,0 +1,12 @@
+Plik testowy:
+
+4
+Podaj poprawną liczbęPodaj poprawną liczbęNie można dzielić przez 0Niepoprawna operacjaPodaj poprawną liczbę
+Niepoprawna operacja
+3
+4
+623
+Nie można error dzielić przez 0
+2 error
+Koniec pliku testowego
+5

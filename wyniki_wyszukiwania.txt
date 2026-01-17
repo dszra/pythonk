@@ -1,0 +1,2 @@
+Nie można error dzielić przez 0
+2 error
