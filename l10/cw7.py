@@ -24,7 +24,7 @@ class Telewizor:
         return print("Telewizor wyłączony, musisz najpierw go włączyć")
     
     def ciszej(self):
-        if self.__wlaczony == True and self.__wlaczony > 0:
+        if self.__wlaczony == True and self.__glosnosc > 0:
             self.__glosnosc -= 1
             return print(f"głośność zmniejszona, obecnei wynosi {self.__glosnosc}")
         elif self.__wlaczony == True:
